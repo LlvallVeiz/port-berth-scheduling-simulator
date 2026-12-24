@@ -1,0 +1,34 @@
+{
+  "name": "busy-terminal",
+  "description": "Stochastic traffic at a four-berth terminal: 60 vessels, exponential inter-arrivals (mean 7 h), seeded for reproducibility. Synthetic data, not a real port.",
+  "seed": 42,
+  "setup_hours": 0.75,
+  "demurrage_cost_per_hour": 1200,
+  "queue_policy": "fcfs",
+  "allocation_strategy": "best-fit",
+  "berths": [
+    {"id": "B1", "length_m": 320, "depth_m": 15.0},
+    {"id": "B2", "length_m": 280, "depth_m": 14.0},
+    {"id": "B3", "length_m": 220, "depth_m": 12.0},
+    {"id": "B4", "length_m": 180, "depth_m": 10.5}
+  ],
+  "cranes": {
+    "total": 10,
+    "productivity_teu_per_hour": 30,
+    "min_per_vessel": 1,
+    "max_per_vessel": 4,
+    "interference_factor": 0.04
+  },
+  "generation": {
+    "count": 60,
+    "interarrival_mean_hours": 7,
+    "teu_min": 400,
+    "teu_max": 2400,
+    "length_min_m": 140,
+    "length_max_m": 300,
+    "draft_min_m": 9,
+    "draft_max_m": 14.5,
+    "deadline_slack_min_hours": 36,
+    "deadline_slack_max_hours": 96
+  }
+}

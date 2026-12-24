@@ -1,0 +1,10 @@
+Scenario "busy-terminal": configuration valid (4 berths, 10 cranes, queue=fcfs, allocation=best-fit, seed=42)
+Simulated 60 vessels, 85465 TEU over 458.04 h; avg wait 11.69 h, berth occupancy 62.1%, crane utilization 71.2%
+[PASS] little's law (system L=lambda*W) — L=4.014521 lambda*W=4.014521 |diff|=0
+[PASS] little's law (anchorage Lq=lambda*Wq) — L=1.531898 lambda*W=1.531898 |diff|=0
+[PASS] berth occupancy within [0,1] — occupancy=0.6207
+[PASS] crane utilization within [0,1] — utilization=0.7117
+[PASS] per-call time ordering — arrival <= berth start < departure for every call
+[PASS] no berth double-booked — 4 berth(s), intervals disjoint
+[PASS] crane pool feasibility — peak cranes in use=10, pool=10
+All analytic checks passed.

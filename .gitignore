@@ -1,0 +1,7 @@
+/portberth
+*.exe
+*.test
+*.out
+coverage.out
+.DS_Store
+__pycache__/

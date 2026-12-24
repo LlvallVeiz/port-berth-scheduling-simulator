@@ -1,0 +1,7 @@
+queue_policy,allocation_strategy,vessels,total_teu,makespan_hours,avg_waiting_hours,p95_waiting_hours,max_waiting_hours,avg_turnaround_hours,berth_occupancy,crane_utilization,throughput_teu_per_day,late_vessels,demurrage_cost_proxy
+fcfs,first-fit,60,85465,463.800,12.871,30.200,43.318,31.869,0.6144,0.7023,4422.506,2,926730.56
+fcfs,best-fit,60,85465,458.036,11.694,31.389,35.932,30.647,0.6207,0.7117,4478.162,2,841997.20
+largest-first,first-fit,60,85465,455.626,13.707,68.767,84.854,32.987,0.6347,0.7135,4501.854,5,986907.63
+largest-first,best-fit,60,85465,444.244,12.297,59.855,126.043,32.297,0.6753,0.7303,4617.196,3,885417.58
+earliest-deadline,first-fit,60,85465,458.519,14.302,50.835,54.079,34.410,0.6578,0.7086,4473.447,0,1029766.55
+earliest-deadline,best-fit,60,85465,519.821,22.575,84.731,106.767,42.560,0.5767,0.6252,3945.900,13,1625370.16

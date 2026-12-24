@@ -1,0 +1,45 @@
+{
+  "name": "congested-peak",
+  "description": "Peak-season stress test: 40 vessels arriving every 6 h on average at a three-berth, nine-crane terminal, so anchorage queues form and queue policy choice matters. Synthetic data, not a real port.",
+  "seed": 7,
+  "setup_hours": 0.75,
+  "demurrage_cost_per_hour": 1500,
+  "queue_policy": "fcfs",
+  "allocation_strategy": "first-fit",
+  "berths": [
+    {
+      "id": "B1",
+      "length_m": 320,
+      "depth_m": 15.0
+    },
+    {
+      "id": "B2",
+      "length_m": 260,
+      "depth_m": 13.0
+    },
+    {
+      "id": "B3",
+      "length_m": 200,
+      "depth_m": 11.0
+    }
+  ],
+  "cranes": {
+    "total": 9,
+    "productivity_teu_per_hour": 30,
+    "min_per_vessel": 1,
+    "max_per_vessel": 4,
+    "interference_factor": 0.04
+  },
+  "generation": {
+    "count": 40,
+    "interarrival_mean_hours": 6,
+    "teu_min": 600,
+    "teu_max": 2600,
+    "length_min_m": 150,
+    "length_max_m": 290,
+    "draft_min_m": 9.5,
+    "draft_max_m": 13.5,
+    "deadline_slack_min_hours": 30,
+    "deadline_slack_max_hours": 84
+  }
+}

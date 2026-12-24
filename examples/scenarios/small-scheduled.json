@@ -1,0 +1,28 @@
+{
+  "name": "small-scheduled",
+  "description": "Six explicitly scheduled vessels at a two-berth terminal. Small enough to trace by hand; used in the README walkthrough. Synthetic data.",
+  "seed": 1,
+  "setup_hours": 0.5,
+  "demurrage_cost_per_hour": 800,
+  "queue_policy": "fcfs",
+  "allocation_strategy": "first-fit",
+  "berths": [
+    {"id": "B1-deep", "length_m": 300, "depth_m": 14},
+    {"id": "B2-shallow", "length_m": 200, "depth_m": 11}
+  ],
+  "cranes": {
+    "total": 4,
+    "productivity_teu_per_hour": 25,
+    "min_per_vessel": 1,
+    "max_per_vessel": 3,
+    "interference_factor": 0.05
+  },
+  "vessels": [
+    {"id": "MV-Aurora", "arrival_hour": 0, "teu_exchange": 750, "length_m": 250, "draft_m": 12.0, "deadline_hour": 30},
+    {"id": "MV-Bima", "arrival_hour": 1, "teu_exchange": 500, "length_m": 180, "draft_m": 10.0, "deadline_hour": 36},
+    {"id": "MV-Cakra", "arrival_hour": 2, "teu_exchange": 1500, "length_m": 280, "draft_m": 13.0, "deadline_hour": 48},
+    {"id": "MV-Dewi", "arrival_hour": 6, "teu_exchange": 400, "length_m": 160, "draft_m": 9.5, "deadline_hour": 40},
+    {"id": "MV-Eka", "arrival_hour": 14, "teu_exchange": 900, "length_m": 230, "draft_m": 11.5, "deadline_hour": 60},
+    {"id": "MV-Fajar", "arrival_hour": 20, "teu_exchange": 600, "length_m": 190, "draft_m": 10.5, "deadline_hour": 72}
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "scenario_name": "busy-terminal",
+  "seed": 42,
+  "entries": [
+    {
+      "queue_policy": "fcfs",
+      "allocation_strategy": "first-fit",
+      "kpis": {
+        "vessels": 60,
+        "total_teu": 85465,
+        "makespan_hours": 463.8003920521409,
+        "avg_waiting_hours": 12.871257810567654,
+        "p95_waiting_hours": 30.20041701927218,
+        "max_waiting_hours": 43.31787080034195,
+        "avg_service_hours": 18.997595017200993,
+        "avg_turnaround_hours": 31.868852827768645,
+        "max_turnaround_hours": 59.780431186815406,
+        "berth_occupancy": 0.6144107037019904,
+        "crane_utilization": 0.7023012615834842,
+        "throughput_teu_per_day": 4422.505964094585,
+        "late_vessels": 2,
+        "total_late_hours": 18.100355617712864,
+        "demurrage_cost_proxy": 926730.5623608711,
+        "total_waiting_hours": 772.2754686340593
+      }
+    },
+    {
+      "queue_policy": "fcfs",
+      "allocation_strategy": "best-fit",
+      "kpis": {
+        "vessels": 60,
+        "total_teu": 85465,
+        "makespan_hours": 458.0360806575128,
+        "avg_waiting_hours": 11.694405531303651,
+        "p95_waiting_hours": 31.388651997570037,
+        "max_waiting_hours": 35.93169507466068,
+        "avg_service_hours": 18.95218315400381,
+        "avg_turnaround_hours": 30.646588685307457,
+        "max_turnaround_hours": 56.93737689284251,
+        "berth_occupancy": 0.6206557939758108,
+        "crane_utilization": 0.7117379981675855,
+        "throughput_teu_per_day": 4478.162499896408,
+        "late_vessels": 2,
+        "total_late_hours": 14.922011916227746,
+        "demurrage_cost_proxy": 841997.1982538629,
+        "total_waiting_hours": 701.6643318782191
+      }
+    },
+    {
+      "queue_policy": "largest-first",
+      "allocation_strategy": "first-fit",
+      "kpis": {
+        "vessels": 60,
+        "total_teu": 85465,
+        "makespan_hours": 455.62561930591085,
+        "avg_waiting_hours": 13.707050465814648,
+        "p95_waiting_hours": 68.76696293520806,
+        "max_waiting_hours": 84.85420008956633,
+        "avg_service_hours": 19.280000869199235,
+        "avg_turnaround_hours": 32.987051335013895,
+        "max_turnaround_hours": 100.98614453401079,
+        "berth_occupancy": 0.6347316761479499,
+        "crane_utilization": 0.7134716643537904,
+        "throughput_teu_per_day": 4501.853963182948,
+        "late_vessels": 5,
+        "total_late_hours": 83.36276784646833,
+        "demurrage_cost_proxy": 986907.6335386545,
+        "total_waiting_hours": 822.4230279488788
+      }
+    },
+    {
+      "queue_policy": "largest-first",
+      "allocation_strategy": "best-fit",
+      "kpis": {
+        "vessels": 60,
+        "total_teu": 85465,
+        "makespan_hours": 444.24365872793453,
+        "avg_waiting_hours": 12.297466401264833,
+        "p95_waiting_hours": 59.85461850337893,
+        "max_waiting_hours": 126.04269143275224,
+        "avg_service_hours": 19.999839060898843,
+        "avg_turnaround_hours": 32.297305462163685,
+        "max_turnaround_hours": 143.40727476608558,
+        "berth_occupancy": 0.6752996469831624,
+        "crane_utilization": 0.7303234470378386,
+        "throughput_teu_per_day": 4617.195900721184,
+        "late_vessels": 3,
+        "total_late_hours": 143.23498992914642,
+        "demurrage_cost_proxy": 885417.580891068,
+        "total_waiting_hours": 737.8479840758899
+      }
+    },
+    {
+      "queue_policy": "earliest-deadline",
+      "allocation_strategy": "first-fit",
+      "kpis": {
+        "vessels": 60,
+        "total_teu": 85465,
+        "makespan_hours": 458.5188858007773,
+        "avg_waiting_hours": 14.302313193095246,
+        "p95_waiting_hours": 50.834562084006336,
+        "max_waiting_hours": 54.07936958844212,
+        "avg_service_hours": 20.108113654662564,
+        "avg_turnaround_hours": 34.410426847757805,
+        "max_turnaround_hours": 78.38407899221892,
+        "berth_occupancy": 0.6578174076585159,
+        "crane_utilization": 0.7086171394467803,
+        "throughput_teu_per_day": 4473.447143660757,
+        "late_vessels": 0,
+        "total_late_hours": 0,
+        "demurrage_cost_proxy": 1029766.5499028577,
+        "total_waiting_hours": 858.1387915857148
+      }
+    },
+    {
+      "queue_policy": "earliest-deadline",
+      "allocation_strategy": "best-fit",
+      "kpis": {
+        "vessels": 60,
+        "total_teu": 85465,
+        "makespan_hours": 519.8205970167573,
+        "avg_waiting_hours": 22.574585555511835,
+        "p95_waiting_hours": 84.731095572595,
+        "max_waiting_hours": 106.76742731739614,
+        "avg_service_hours": 19.985891569682334,
+        "avg_turnaround_hours": 42.56047712519416,
+        "max_turnaround_hours": 131.00581812265375,
+        "berth_occupancy": 0.5767150729804014,
+        "crane_utilization": 0.6251738646028179,
+        "throughput_teu_per_day": 3945.8998196138755,
+        "late_vessels": 13,
+        "total_late_hours": 291.6876846516306,
+        "demurrage_cost_proxy": 1625370.1599968523,
+        "total_waiting_hours": 1354.4751333307102
+      }
+    }
+  ]
+}
